@@ -127,6 +127,10 @@ export default function App() {
     }
   };
 
+  const handleSplashComplete = useCallback(() => {
+    setShowSplash(false);
+  }, []);
+
   if (activeBook) {
     return (
       <EbookReader
@@ -140,7 +144,7 @@ export default function App() {
   return (
     <div id="top" className="min-h-screen bg-[#F8F5EF] text-[#171614] flex flex-col">
       {/* Opening Logo & Welcoming Author Quote Animation */}
-      <OpeningSplash visible={showSplash} onComplete={() => setShowSplash(false)} />
+      <OpeningSplash visible={showSplash} onComplete={handleSplashComplete} />
 
       {/* Top Bar Contract: 3 zones separated by gap-8 */}
       <header className="sticky top-0 z-30 bg-[#F8F5EF]/95 backdrop-blur-sm border-b border-[#171614]/10">
