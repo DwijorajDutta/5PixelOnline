@@ -1,0 +1,6 @@
+{
+  "name": "5 Pixel Publishers",
+  "description": "Independent publication house by Dwijoraj Dutta. Read all published eBooks free online without registration, or request offline PDF editions via email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
