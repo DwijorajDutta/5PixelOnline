@@ -44,6 +44,14 @@ export const AUTHOR_NAME = 'Dwijoraj Dutta';
 export const PUBLISHER_NAME = '5 Pixel Publishers';
 export const SERIES_NAME = 'Mr. Detective Fiction Novel Series';
 
+export function assetUrl(relativePath: string): string {
+  const base = import.meta.env.BASE_URL || './';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${relativePath.replace(/^\/+/, '')}`;
+}
+
+export const PUBLISHER_LOGO_URL = assetUrl('assets/aistudio/5_Pixel_Publishers_b4ea5fb5.png');
+
 export const AUTHOR_WELCOME_QUOTE = {
   text: 'Every story begins as five quiet pixels of light in the dark—waiting for a reader to give it form, breath, and a second life.',
   attribution: 'Dwijoraj Dutta',
@@ -69,7 +77,7 @@ export const BOOKS: Book[] = [
       'When brilliant inventor Reginald Finch is found dead beside his prized Clockwork Canary inside a locked room at the Grand Horizon Hotel—with the bird’s glass case shattered from the inside and a tiny brass speck beside his ear—only Mr. David Donaldson ("Mr. Detective") and his assistant Shaun Huff can uncover the invisible weapon behind the crime.',
     authorNote:
       'The debut mystery of the Mr. Detective Fiction Novel Series—introducing Mr. David Donaldson, Shaun Huff, and Inspector Barnes.',
-    coverImage: '/assets/covers/mr-detective-vol-1.jpg',
+    coverImage: assetUrl('assets/covers/mr-detective-vol-1.jpg'),
     cover: {
       bg: '#19292B',
       text: '#F3EBD8',
@@ -197,7 +205,7 @@ export const BOOKS: Book[] = [
       'A pianist vanishes from a locked stage while the piano keeps playing on its own. Soon, more musicians disappear in the same impossible way. Mr. Detective and Shaun Huff follow the clues deep beneath the city to uncover a ghost from the past—and a secret burning for twenty years.',
     authorNote:
       'The second mystery in the Mr. Detective series, concluding with the ominous ticket that launches Volume 3.',
-    coverImage: '/assets/covers/mr-detective-vol-2.jpg',
+    coverImage: assetUrl('assets/covers/mr-detective-vol-2.jpg'),
     cover: {
       bg: '#2E1E16',
       text: '#F5EBDD',
@@ -533,7 +541,7 @@ export const BOOKS: Book[] = [
       'A mysterious ticket. A ghost train. Sixty passengers who vanish into thin air. When an anonymous ticket appears on Mr. Detective\'s doorstep, he and Shaun board the Midnight Express—and must race through an endless, ever-changing train before the Conductor claims every soul on board.',
     authorNote:
       'The third mystery in the Mr. Detective series, concluding with an epilogue pointing toward Volume 4: The Case of the Lighthouse Keeper.',
-    coverImage: '/assets/covers/mr-detective-vol-3.jpg',
+    coverImage: assetUrl('assets/covers/mr-detective-vol-3.jpg'),
     cover: {
       bg: '#12202E',
       text: '#EAF1F7',

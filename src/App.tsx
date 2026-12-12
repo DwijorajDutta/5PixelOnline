@@ -13,6 +13,7 @@ import {
   AUTHOR_WELCOME_QUOTE,
   BOOKS,
   PUBLISHER_EMAIL,
+  PUBLISHER_LOGO_URL,
   PUBLISHER_NAME,
   SERIES_NAME,
   buildPdfRequestMailto,
@@ -250,7 +251,7 @@ export default function App() {
                   <div className="flex items-center gap-4">
                     <div className="w-14 h-14 rounded-md overflow-hidden border border-[#171614]/10 shrink-0 bg-[#E4DDD0]">
                       <img
-                        src="/assets/aistudio/5_Pixel_Publishers_b4ea5fb5.png"
+                        src={PUBLISHER_LOGO_URL}
                         alt="5 Pixel Publishers crest"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover"

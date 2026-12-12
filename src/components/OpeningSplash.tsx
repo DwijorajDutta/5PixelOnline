@@ -1,7 +1,7 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {motion, AnimatePresence} from 'motion/react';
 import {ArrowRight, Check} from 'lucide-react';
-import {AUTHOR_WELCOME_QUOTE, BOOKS, PUBLISHER_NAME} from '../data/books';
+import {AUTHOR_WELCOME_QUOTE, BOOKS, PUBLISHER_LOGO_URL, PUBLISHER_NAME} from '../data/books';
 
 interface OpeningSplashProps {
   visible: boolean;
@@ -126,7 +126,7 @@ export const OpeningSplash: React.FC<OpeningSplashProps> = ({visible, onComplete
             >
               {!logoError && (
                 <img
-                  src="/assets/aistudio/5_Pixel_Publishers_b4ea5fb5.png"
+                  src={PUBLISHER_LOGO_URL}
                   alt="5 Pixel Publishers official logo"
                   referrerPolicy="no-referrer"
                   onLoad={() => setLogoLoaded(true)}
