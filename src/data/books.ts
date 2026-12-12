@@ -45,7 +45,10 @@ export const PUBLISHER_NAME = '5 Pixel Publishers';
 export const SERIES_NAME = 'Mr. Detective Fiction Novel Series';
 
 export function assetUrl(relativePath: string): string {
-  const base = import.meta.env.BASE_URL || './';
+  const base =
+    typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.BASE_URL
+      ? import.meta.env.BASE_URL
+      : './';
   const normalizedBase = base.endsWith('/') ? base : `${base}/`;
   return `${normalizedBase}${relativePath.replace(/^\/+/, '')}`;
 }
